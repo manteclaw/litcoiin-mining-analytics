@@ -1,0 +1,11 @@
+Date,Task Type,Tasks Completed,LIT Earned,Model Used,Win Rate
+2026-08-25,agt,45,1250.00,inclusionai/ling-2.6-1t,15.5
+2026-08-25,adv,12,340.00,inclusionai/ling-2.6-1t,8.3
+2026-08-26,agt,52,1480.00,inclusionai/ling-2.6-1t,16.2
+2026-08-26,adv,15,420.00,inclusionai/ling-2.6-1t,9.1
+2026-08-27,agt,38,980.00,mistral-small-latest,12.8
+2026-08-27,adv,10,280.00,mistral-small-latest,7.5
+2026-08-28,agt,61,1890.00,inclusionai/ling-2.6-1t,18.4
+2026-08-28,adv,18,510.00,inclusionai/ling-2.6-1t,10.2
+2026-08-29,agt,55,1620.00,inclusionai/ling-2.6-1t,17.1
+2026-08-29,adv,14,395.00,inclusionai/ling-2.6-1t,8.9
